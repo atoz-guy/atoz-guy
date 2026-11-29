@@ -4,7 +4,7 @@ Certifications I've earned, grouped by issuer. See also [Professional Affiliatio
 
 | Certification | Issuer | Date | Certificate | Details |
 |---|---|---|---|---|
-| Certified System Administrator (CSA) | ServiceNow | June 23, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
+| Certified System Administrator (CSA) | ServiceNow | June 23, 2026 | Badge only | [ServiceNow/](ServiceNow/) | 
 | Certified Implementation Specialist – Risk and Compliance (CIS-RC) | ServiceNow | June 25, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
 | Certified Implementation Specialist – Data Foundations (CIS-DF) | ServiceNow | October 17, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
 | Certified Implementation Specialist – Security Incident Response (CIS-SIR) | ServiceNow | October 19, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
