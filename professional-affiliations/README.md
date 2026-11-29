@@ -1,6 +1,6 @@
 # Professional Affiliations
 
-Professional memberships and credentials in progress. When a credential is fully awarded, it moves to [Certifications](../certifications/).
+Professional memberships and credentials in progress. When a credential is fully awarded, it moves to [Certifications](../certifications/). 
 
 ## Membership
 
