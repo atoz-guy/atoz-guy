@@ -36,7 +36,7 @@ Certificates grouped by issuer.
 ISACA member; CRISC examination passed (certification pending). CISM and CISA next.
 
 **[Training & Job Simulations](training/)**<br>
-Forage job simulations with Johnson & Johnson, Datacom, Mastercard and Deloitte, plus short courses.
+Forage job simulations with BCG, Johnson & Johnson, Datacom, Mastercard and Deloitte, plus short courses.
 
 **[Featured Work](#-featured-work)**<br>
 Projects, labs and write-ups that put these skills to use.
