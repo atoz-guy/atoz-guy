@@ -6,6 +6,7 @@ Job simulations, short courses and program badges. These show hands-on practice 
 
 | Simulation | Company | Completed | Certificate | Details |
 |---|---|---|---|---|
+| Introduction to Data for Decision Makers | BCG | December 3, 2026 | [PDF](Forage/forage-bcg-data-decision-makers-certificate.pdf) | [Forage/](Forage/) |
 | Robotics and Controls | Johnson & Johnson MedTech | April 20, 2026 | [PDF](Forage/forage-jj-robotics-controls-certificate.pdf) | [Forage/](Forage/) |
 | Partnering with AI in the Workplace | Datacom | April 14, 2026 | [PDF](Forage/forage-datacom-ai-workplace-certificate.pdf) | [Forage/](Forage/) |
 | Cybersecurity | Mastercard | March 27, 2026 | [PDF](Forage/forage-mastercard-cybersecurity-certificate.pdf) | [Forage/](Forage/) |

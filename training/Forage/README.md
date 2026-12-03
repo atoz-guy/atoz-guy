@@ -4,10 +4,27 @@ Free, self-paced job simulations on [Forage](https://www.theforage.com/), built 
 
 | Simulation | Company | Completed | Certificate |
 |---|---|---|---|
+| [Introduction to Data for Decision Makers](#introduction-to-data-for-decision-makers-job-simulation-bcg) | BCG | December 3, 2026 | [PDF](./forage-bcg-data-decision-makers-certificate.pdf) |
 | [Robotics and Controls](#robotics-and-controls-job-simulation-johnson--johnson-medtech) | Johnson & Johnson MedTech | April 20, 2026 | [PDF](./forage-jj-robotics-controls-certificate.pdf) |
 | [Partnering with AI in the Workplace](#partnering-with-ai-in-the-workplace-job-simulation-datacom) | Datacom | April 14, 2026 | [PDF](./forage-datacom-ai-workplace-certificate.pdf) |
 | [Cybersecurity](#cybersecurity-job-simulation-mastercard) | Mastercard | March 27, 2026 | [PDF](./forage-mastercard-cybersecurity-certificate.pdf) |
 | [Cyber](#cyber-job-simulation-deloitte-australia) | Deloitte Australia | March 26, 2026 | [PDF](./forage-deloitte-cyber-certificate.pdf) |
+
+---
+
+## Introduction to Data for Decision Makers Job Simulation: BCG
+
+* **Platform:** Forage | **Completed:** December 3, 2026
+* [View Certificate (PDF)](./forage-bcg-data-decision-makers-certificate.pdf)
+
+**What I did**
+
+In the simulation, I advised a hypothetical client on the performance of a multi-channel ad campaign. I:
+
+* Analyzed customer conversion trends using simulated data to assess campaign effectiveness across channels and audiences.
+* Synthesized insights and delivered a clear, data-backed recommendation tailored to the client's marketing goals.
+
+**Skills:** Campaign performance analysis · Conversion analysis · Data-driven recommendations · Communicating findings
 
 ---
 
