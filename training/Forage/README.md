@@ -16,6 +16,7 @@ Free, self-paced job simulations on [Forage](https://www.theforage.com/), built 
 
 * **Platform:** Forage | **Completed:** December 3, 2026
 * [View Certificate (PDF)](./forage-bcg-data-decision-makers-certificate.pdf)
+* [See my work: data analysis and recommendation slide](https://github.com/atoz-guy/Data-Analytics-Portfolio/tree/main/BCG-Campaign-Performance-Analysis)
 
 **What I did**
 
