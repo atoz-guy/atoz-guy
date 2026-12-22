@@ -16,7 +16,6 @@ ISACA is the global professional association for IT governance, risk, security a
 |---|---|---|---|
 | [Certified in Risk and Information Systems Control (CRISC)](#certified-in-risk-and-information-systems-control-crisc) | Examination passed, certification pending | November 1, 2026 | [ISACA Certificate (PDF)](./crisc-exam-passer-certificate.pdf) |
 | [Certified Information Security Manager (CISM)](#certified-information-security-manager-cism) | Examination passed, certification pending | December 11, 2026 | [ISACA Certificate (PDF)](./cism-exam-passer-certificate.pdf) |
-| Certified Information Systems Auditor (CISA) | Planned | | |
 
 ### Certified in Risk and Information Systems Control (CRISC)
 
