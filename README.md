@@ -33,7 +33,7 @@ I also run **AtoZ CyberLabs** (*Repair · Protect · Learn · Explore*), where I
 Certificates grouped by issuer.
 
 **[Professional Affiliations](professional-affiliations/)**<br>
-ISACA member; CRISC examination passed (certification pending). CISM and CISA next.
+ISACA member; CRISC and CISM examinations passed (certifications pending). CISA next.
 
 **[Training & Job Simulations](training/)**<br>
 Forage job simulations with BCG, Johnson & Johnson, Datacom, Mastercard and Deloitte, plus short courses.
@@ -58,7 +58,7 @@ Projects, labs and write-ups that put these skills to use.
 
 ## 🚀 What's next
 
-- CISM in December 2026
+- CISA, the third ISACA credential
 - Hands-on ServiceNow builds in my PDI
 - NIST CSF gap analysis of my own business
 

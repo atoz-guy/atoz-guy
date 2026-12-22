@@ -13,5 +13,5 @@ Professional memberships and credentials in progress. When a credential is fully
 | Credential | Status | Date | Evidence | Details |
 |---|---|---|---|---|
 | CRISC (ISACA) | Examination passed, certification pending | November 1, 2026 | [PDF](ISACA/crisc-exam-passer-certificate.pdf) | [ISACA/](ISACA/) |
-| CISM (ISACA) | Planned | | | |
+| CISM (ISACA) | Examination passed, certification pending | December 11, 2026 | [PDF](ISACA/cism-exam-passer-certificate.pdf) | [ISACA/](ISACA/) |
 | CISA (ISACA) | Planned | | | |
