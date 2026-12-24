@@ -1,6 +1,6 @@
 # Certifications
 
-Certifications I've earned, grouped by issuer. See also [Professional Affiliations](../professional-affiliations/) and [Training & Job Simulations](../training/).
+Certifications I've earned, grouped by issuer. See also [Professional Affiliations](../professional-affiliations/) and [Training & Job Simulations](../training/). 
 
 | Certification | Issuer | Date | Certificate | Details |
 |---|---|---|---|---|
