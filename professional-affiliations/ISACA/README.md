@@ -1,6 +1,6 @@
 # ISACA
 
-ISACA is the global professional association for IT governance, risk, security and audit, and the issuing body for CRISC, CISM and CISA.
+ISACA is the global professional association for IT governance, risk, security and audit, and the issuing body for CRISC, CISM and CISA. 
 
 ## Membership
 
