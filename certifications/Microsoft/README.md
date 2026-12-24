@@ -6,7 +6,7 @@
 | [Identity and Access Administrator Associate](#identity-and-access-administrator-associate) | SC-300 | June 20, 2026 | June 20, 2027 | [Microsoft Learn](https://learn.microsoft.com/en-us/users/afjiwa-3909/credentials/8edff3e9d9b7a36a) |
 | [Information Security Administrator Associate](#information-security-administrator-associate) | SC-401 | June 24, 2026 | June 24, 2027 | [Microsoft Learn](https://learn.microsoft.com/api/credentials/share/en-us/AfJiwa-3909/65834D9ABB93C2A?sharingId=333A4295D8E97B98) |
 | [Azure Administrator Associate](#azure-administrator-associate) | AZ-104 | June 27, 2026 | June 27, 2027 | [Microsoft Learn](https://learn.microsoft.com/en-us/users/afjiwa-3909/credentials/d54f56cbfc916ce3) |
-| [Power BI Data Analyst Associate](#power-bi-data-analyst-associate) | PL-300 | October 16, 2026 | October 17, 2027 | [Microsoft Learn](https://learn.microsoft.com/en-us/users/afjiwa-3909/credentials/c10302e5603f1c3c) |
+| [Power BI Data Analyst Associate](#power-bi-data-analyst-associate) | PL-300 | October 16, 2026 | October 17, 2027 | [Microsoft Learn](https://learn.microsoft.com/en-us/users/afjiwa-3909/credentials/c10302e5603f1c3c) | 
 
 ---
 
