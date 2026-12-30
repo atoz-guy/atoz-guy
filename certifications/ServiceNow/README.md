@@ -7,6 +7,7 @@
 | [Certified Implementation Specialist – Data Foundations (CIS-DF)](#certified-implementation-specialist--data-foundations-cis-df) | October 17, 2026 | [Credly](https://www.credly.com/badges/b4818061-9dbb-494d-acba-327192b9a4b8) |
 | [Certified Implementation Specialist – Security Incident Response (CIS-SIR)](#certified-implementation-specialist--security-incident-response-cis-sir) | October 19, 2026 | [Credly](https://www.credly.com/badges/539ea2e3-006d-4ead-9e6d-3d601bed2c6c) |
 | [Certified Implementation Specialist – Vulnerability Response (CIS-VR)](#certified-implementation-specialist--vulnerability-response-cis-vr) | October 30, 2026 | [Credly](https://www.credly.com/badges/1406df90-c214-413e-8102-ea9fd1d3daf0) | 
+| [Delivery Accreditation – AI Agents](#delivery-accreditation--ai-agents) | December 28, 2026 | [Credly](https://www.credly.com/badges/9535ddc8-be7b-4959-bce6-b520c52a456f) |
 
 ---
 
@@ -57,3 +58,13 @@ Afiz Jiwa<br>
 
 * **Issued:** October 30, 2026
 * [Verify Credential on Credly](https://www.credly.com/badges/1406df90-c214-413e-8102-ea9fd1d3daf0)
+
+---
+
+## Delivery Accreditation – AI Agents
+
+Afiz Jiwa<br>
+[<img width="200" alt="ServiceNow AI Agents accreditation badge" src="ai-agents-badge.png" />](https://www.credly.com/badges/9535ddc8-be7b-4959-bce6-b520c52a456f)
+
+* **Focus:** Configuring and maintaining ServiceNow AI Agents | **Issued:** December 28, 2026
+* [Verify Credential on Credly](https://www.credly.com/badges/9535ddc8-be7b-4959-bce6-b520c52a456f)

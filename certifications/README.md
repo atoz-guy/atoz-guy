@@ -9,6 +9,7 @@ Certifications I've earned, grouped by issuer. See also [Professional Affiliatio
 | Certified Implementation Specialist – Data Foundations (CIS-DF) | ServiceNow | October 17, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
 | Certified Implementation Specialist – Security Incident Response (CIS-SIR) | ServiceNow | October 19, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
 | Certified Implementation Specialist – Vulnerability Response (CIS-VR) | ServiceNow | October 30, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
+| Delivery Accreditation – AI Agents | ServiceNow | December 28, 2026 | Badge only | [ServiceNow/](ServiceNow/) |
 | Cybersecurity Architect Expert (SC-100) | Microsoft | June 22, 2026 | [Image](Microsoft/sc-100-certificate.png) | [Microsoft/](Microsoft/) |
 | Identity and Access Administrator Associate (SC-300) | Microsoft | June 20, 2026 | [Image](Microsoft/sc-300-certificate.png) | [Microsoft/](Microsoft/) |
 | Information Security Administrator Associate (SC-401) | Microsoft | June 24, 2026 | [Image](Microsoft/sc-401-certificate.png) | [Microsoft/](Microsoft/) |
