@@ -6,7 +6,7 @@ UC San Diego post-graduate certificate in Cybersecurity (GRC), working toward go
 
 I came to security from the hardware side. I spent 10+ years doing micro-soldering and board-level repair, so I tend to look at systems from the bottom up. Now I put that same attention to detail into risk, controls and compliance: figuring out what matters, who owns it, and how to prove it's handled.
 
-I also run **AtoZ CyberLabs** (*Repair · Protect · Learn · Explore*), where I do repairs, host youth robotics workshops, work on drones and sell security tools. It's also my real-world test environment for GRC. 
+I also run **AtoZ CyberLabs** (*Repair · Protect · Learn · Explore*), where I do repairs, host youth robotics workshops, work on drones and sell security tools. It's also my real-world test environment for GRC.  
 
 ---
 
