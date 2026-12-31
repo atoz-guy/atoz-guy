@@ -2,7 +2,7 @@
 
 Job simulations, short courses and program badges. These show hands-on practice and continued learning; they are not certifications. Earned credentials are in [Certifications](../certifications/). 
 
-## Job Simulations (Forage)
+## Job Simulations (Forage) 
 
 | Simulation | Company | Completed | Certificate | Details |
 |---|---|---|---|---|
